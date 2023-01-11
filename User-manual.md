@@ -134,3 +134,55 @@ npm run build:server
 ```
 
 This scriot builds the backend and creates a folder named build at **`ecvs/src/server/build`**
+
+## Testing and quality
+
+Ecves has been tested with unit and integration tests on the backend. Also lots of manual testing has been conducted by various users
+on various devices and operating systems.
+
+E2e testing has been also utilized to assert the functionality in production.
+
+With testing the goal has been to assert the quality of the code and also to protect against regression while on development.
+
+### Testing the backend
+
+To run the backend tests run the following command at the server folder.
+
+**`ecvs/server`**
+```bash
+npm run test
+```
+
+This will start the automated tests.
+
+To create coverage report run the following command
+
+**`ecvs/server`**
+```bash
+npm run coverage
+```
+
+### Testing the frontend (e2e testing)
+
+To run the e2e and integration tests will be little tricky.
+
+Open terminal at the root of the project and run the following commands to build and copy the latest version and to start the test build.
+**`ecvs`**
+```bash
+npm run build:frontend
+npm run build:server
+npm run test:server
+```
+
+Open another terminal at the same folder and run the following command to start automatic cypress tests.
+**`ecvs`**
+```bash
+npm run cypress:e2e
+```
+
+You could also open cypress and do the testing on your own in the browser.
+
+**`ecvs`**
+```bash
+npm run cypress:open
+```
