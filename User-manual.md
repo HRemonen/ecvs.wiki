@@ -32,3 +32,107 @@ Users are able to contact the poster directly or apply through the platform.
 Authenticated users can view these postings in detail and use their Ecv's to apply.
 
 Visitors are able to view the headings of the job openings, but they are unable to view them in detail or apply.
+
+# Running locally
+
+To run Ecves locally clone the [git repository](https://github.com/HRemonen/ecvs).
+
+```bash
+git@github.com:HRemonen/ecvs.git
+```
+
+## Setup
+
+Setup your env file with the following information
+
+**`ecvs/src/server/.env`**
+```env
+MONGODB_URI={YOUR MONGO DB ADDRESS}
+TEST_MONGODB_URI={YOUR TEST MONGO DB ADDRESS}
+
+SECRET={YOUR SECRET KEY}
+
+PORT=3001
+```
+
+Setup your eslint, tsconfig etc. configuration files as you like.
+
+Remember to setup their ignore files as well.
+
+## Installing 
+
+Install the backend 
+
+**`ecvs/src/server/`**
+```bash
+npm install
+```
+
+Install the frontend 
+
+**`ecvs/src/client/`**
+```bash
+npm install
+```
+
+## Running in dev mode
+
+### Server
+
+Start the server in dev mode
+
+**`ecvs/src/server/`**
+```bash
+npm run dev
+```
+
+If the env file is correctly setup, you should see following input
+```bash
+Server running on port 3001
+connected to MongoDB
+```
+
+Now you can access the API endpoints at http://localhost:3001/api/*
+
+#### API endpoints
+
+Currently Ecves has these API end points in use
+
+* Ecves JSON data @ /api/ecvs
+* Users JSON data @ /api/users
+* Postings JSON data @ /api/postings
+
+### Client
+
+Start the frontend in dev mode
+
+**`ecvs/src/client/`**
+```bash
+npm run dev
+```
+
+Now you can access the website at http://localhost:5173
+
+## Serving files to the backend
+
+### Building & copying frontend to the backend
+
+To server frontend to the backend run the following command at the of the project.
+
+**`ecvs/`**
+```bash
+npm run build:frontend
+```
+
+This script builds the frontend and copies the dist/ to the server folder at **`ecvs/src/server/dist`**
+
+### Building the backend
+
+To build the backend run the following command at the root of the project.
+
+**`ecvs/`**
+```bash
+npm run build:server
+```
+
+This scriot builds the backend and creates a folder named build at **`ecvs/src/server/build`**
