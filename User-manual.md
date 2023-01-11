@@ -1,5 +1,3 @@
-# User manual
-
 Application is live on the web hosted via [Fly.io](https://fly.io/). Visit the website at [Ecves](https://ecves.fly.dev/).
 
 ## Account creation and login
