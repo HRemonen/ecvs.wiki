@@ -167,7 +167,8 @@ npm run coverage
 To run the e2e and integration tests will be little tricky.
 
 Open terminal at the root of the project and run the following commands to build and copy the latest version and to start the test build.
-**`ecvs`**
+
+**`ecvs/`**
 ```bash
 npm run build:frontend
 npm run build:server
@@ -175,14 +176,15 @@ npm run test:server
 ```
 
 Open another terminal at the same folder and run the following command to start automatic cypress tests.
-**`ecvs`**
+
+**`ecvs/`**
 ```bash
 npm run cypress:e2e
 ```
 
 You could also open cypress and do the testing on your own in the browser.
 
-**`ecvs`**
+**`ecvs/`**
 ```bash
 npm run cypress:open
 ```
