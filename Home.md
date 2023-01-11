@@ -1,6 +1,6 @@
 Welcome to the Ecves wiki page. Here you can view various documents regarding the project.
 
-* ReadMe, an introduction
+* [README, an introduction to Ecves](https://github.com/HRemonen/ecvs/blob/main/README.md)
 * User manual
 
 
